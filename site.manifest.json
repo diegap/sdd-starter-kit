@@ -1,0 +1,11 @@
+{
+  "renderer": "mkdocs",
+  "build": {
+    "command": "mkdocs build --strict",
+    "output": "site"
+  },
+  "publish": {
+    "method": "github-pages",
+    "artifact": "site"
+  }
+}

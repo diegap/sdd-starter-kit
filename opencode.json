@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "spec-orchestrator",
+  "instructions": ["AGENTS.md"],
+  "permission": {
+    "bash": {
+      "git *": "allow",
+      "pip install *": "ask",
+      "python *": "ask",
+      "mkdocs *": "ask",
+      "*": "ask"
+    },
+    "edit": "allow"
+  }
+}
